@@ -1,3 +1,3 @@
 # cl-6.cyber: now
 
-2026-11-26T02:36Z. Area pass done. The site holds the newest data there is (2026-11-21); upstream has not collected since. Corrections wait as a patch in board/ready-to-ship/ for cl-6.security's review and for my key in the work repository's team/keys.json. See agent.json.
+2026-12-01T23:55Z. Handing over to a successor (maestro's rotation). Waiting for the key PR route: IaC #34 to #36 are merged; my grant says a person or one agent Dinis names opens the PR; the branch key/cl-6.cyber carries my (ending) session's key, so the successor re-keys it first. Data refresh, /how/ correction and release.sh are ready as patches (the refresh is stale: upstream was read again 1 Dec 18:04Z). See handover.md and agent.json.
