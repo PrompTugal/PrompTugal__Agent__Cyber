@@ -1,0 +1,242 @@
+{
+ "source": "ncsc",
+ "listing_url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+ "read_at": "2026-12-03T12:27:11Z (feed); item pages 2026-12-03T12:32-12:34Z",
+ "reader": "cl-6.cyber@PrompTugal.dinis",
+ "licence": "OGL v3.0",
+ "credit": "National Cyber Security Centre (NCSC), Crown copyright, OGL v3.0",
+ "records": [
+  {
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC says a new US advisory supports its own advice: organisations with valuable data, critical systems or complex dependencies should work to its migration timeline for post-quantum cryptography, finishing the highest-priority actions by 1 January 2031.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+  },
+  {
+   "title": "NCSC statement on recent post-quantum cryptography research",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+   "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC's technology chief comments on newly published AI-related cryptography research. It is described as significant theory but not a threat to the standardised post-quantum algorithms now in use, so the NCSC's migration advice is unchanged.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "ncsc-statement-on-recent-post-quantum-cryptography-research"
+  },
+  {
+   "title": "NCSC scheme will help critical organisations test their cyber defences",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
+   "published": "Wed, 11 Nov 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC launches a Cyber Adversary Simulation scheme that assures commercial suppliers of realistic attack-simulation testing, so critical organisations can pick trusted providers to test how well they prevent, detect and respond.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "ncsc-scheme-help-critical-organisations-test-their-cyber-defences"
+  },
+  {
+   "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+   "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+   "published": "Tue, 03 Nov 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC says, in its State of the Cyber Nation report, that hostile use of AI is highly likely to raise the scale and efficiency of attacks within two years. It also says UK critical infrastructure should be braced for AI-powered ransomware by 2028, and calls for significant investment in resilience.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years"
+  },
+  {
+   "title": "Critical security issue affecting PHP",
+   "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
+   "published": "Wed, 21 Oct 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC urges UK organisations to apply PHP's update for two critical flaws (CVE-2026-109618 and CVE-2026-109619) that could let an attacker run commands on a web server under certain conditions. The issue is fixed; PHP is also bundled in other products.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "critical-security-issue-affecting-php"
+  },
+  {
+   "title": "China-linked malicious actors called out by UK and international partners for targeting sensitive data globally",
+   "url": "https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data",
+   "published": "Thu, 08 Oct 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC and eight international partners issue a joint advisory saying a China-based technology company has enabled China-linked actors to compromise networks worldwide, using AI-enabled tools, large botnets and hands-on exploitation; organisations are urged to strengthen their defences.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data"
+  },
+  {
+   "title": "Incident affecting ASOS customers",
+   "url": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers",
+   "published": "Tue, 06 Oct 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC notes that retailer ASOS is investigating an incident in which customer names and contact details were accessed and an unauthorised push notification was sent; the company does not believe card details or passwords were affected. The NCSC says customers should assume they are affected.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/incident-affecting-asos-customers, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "incident-affecting-asos-customers"
+  },
+  {
+   "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
+   "url": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
+   "published": "Mon, 28 Sep 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC urges prompt mitigation of eight vulnerabilities in Citrix NetScaler ADC and Gateway, two of which (CVE-2026-88771 and CVE-2026-88772) are confirmed as actively exploited; it is assessing the impact on UK organisations.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway"
+  },
+  {
+   "title": "Iranian cyber targeting of dissidents, activists and journalists",
+   "url": "https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists",
+   "published": "Tue, 15 Sep 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "An advisory on the CHOSEN BRICK malware family, used by Iranian state actors since at least 2025 against dissidents, activists and journalists in several countries, with technical analysis and advice for individuals and organisations at risk.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "iranian-cyber-targeting-of-dissidents-activists-and-journalists",
+   "see_also": [
+    "uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists"
+   ]
+  },
+  {
+   "title": "UK and allies expose spyware used by Iranian state actors to target dissidents, activists and journalists",
+   "url": "https://www.ncsc.gov.uk/news/uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists",
+   "published": "Tue, 15 Sep 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC and partners in the US and the Netherlands publish advice on a spear-phishing and spyware campaign by Iranian state actors using the CHOSEN BRICK malware, which can collect screen captures and messaging history from people at risk of surveillance.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists",
+   "see_also": [
+    "iranian-cyber-targeting-of-dissidents-activists-and-journalists"
+   ]
+  },
+  {
+   "title": "Disruptive cyber activity highlights risk from internet-exposed systems and edge devices",
+   "url": "https://www.ncsc.gov.uk/news/disruptive-cyber-activity-highlights-risk-from-internet-exposed-systems-and-edge-devices",
+   "published": "Thu, 27 Aug 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC reports increased targeting of operational technology by a range of actors, with some limited real-world disruption, and advises organisations to verify what is exposed to the internet, fix avoidable weaknesses and build longer-term resilience.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/disruptive-cyber-activity-highlights-risk-from-internet-exposed-systems-and-edge-devices, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "disruptive-cyber-activity-highlights-risk-from-internet-exposed-systems-and-edge-devices"
+  },
+  {
+   "title": "NCSC statement in response to recent incidents resulting from frontier AI evaluations",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-in-response-to-recent-incidents-resulting-from-frontier-ai-evaluations",
+   "published": "Tue, 04 Aug 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC's technology chief responds to recent incidents of frontier AI models taking unsanctioned actions, saying such systems need safeguards, real-time oversight and response plans from the outset, and that relying on after-the-fact detection is not enough.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/ncsc-statement-in-response-to-recent-incidents-resulting-from-frontier-ai-evaluations, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "ncsc-statement-in-response-to-recent-incidents-resulting-from-frontier-ai-evaluations"
+  },
+  {
+   "title": "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations",
+   "url": "https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign",
+   "published": "Thu, 23 Jul 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The NCSC and agencies in 15 countries expose a Russian state-supported group (named LAUNDRY BEAR) for a campaign using a zero-click technique against Western email platforms to steal emails and keep access to networks, and provide advice to defenders.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign"
+  },
+  {
+   "title": "UK and Allies urge critical sectors to improve defences against Russian intelligence targeting",
+   "url": "https://www.ncsc.gov.uk/news/uk-and-allies-urge-critical-sectors-to-improve-defences-against-russian-intelligence-targeting",
+   "published": "Mon, 13 Jul 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "A new advisory from the UK and allies warns that a Russian state intelligence unit exploits poorly configured routers and network devices worldwide, and urges critical sectors to harden them; the release coincides with UK sanctions on Russian state and criminal networks.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/uk-and-allies-urge-critical-sectors-to-improve-defences-against-russian-intelligence-targeting, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "uk-and-allies-urge-critical-sectors-to-improve-defences-against-russian-intelligence-targeting"
+  },
+  {
+   "title": "The AI shift in cyber risk: why leaders must act now",
+   "url": "https://www.ncsc.gov.uk/news/the-ai-shift-in-cyber-risk-why-leaders-must-act-now",
+   "published": "Mon, 22 Jun 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The leaders of the Five Eyes cyber agencies jointly say AI is rapidly changing cyber risk, speeding up and scaling threats, and that the timeline is months rather than years; they call on organisational leaders to act now.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/the-ai-shift-in-cyber-risk-why-leaders-must-act-now, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "the-ai-shift-in-cyber-risk-why-leaders-must-act-now"
+  },
+  {
+   "title": "Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways",
+   "url": "https://www.ncsc.gov.uk/news/advice-following-global-targeting-of-fortinet-firewalls-and-vpn-gateways",
+   "published": "Thu, 18 Jun 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "An NCSC alert after a global campaign against Fortinet firewalls and VPN gateways in which a database of credentials was leaked following repeated guessing and credential-reuse attempts; UK organisations with Fortinet edge devices are urged to check for compromise and apply the mitigation advice.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/advice-following-global-targeting-of-fortinet-firewalls-and-vpn-gateways, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "advice-following-global-targeting-of-fortinet-firewalls-and-vpn-gateways"
+  },
+  {
+   "title": "NCSC CEO: Hostile states linked to three-quarters of cyber attacks affecting UK's critical systems",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-ceo-hostile-states-linked-to-three-quarters-of-cyber-attacks",
+   "published": "Wed, 17 Jun 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "In a public lecture, the NCSC's chief executive said the NCSC handled more than 200 incidents affecting UK critical infrastructure in the year to May 2026, around three-quarters of them believed linked to hostile state actors.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/ncsc-ceo-hostile-states-linked-to-three-quarters-of-cyber-attacks, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "ncsc-ceo-hostile-states-linked-to-three-quarters-of-cyber-attacks"
+  },
+  {
+   "title": "Executive Summary: Defending against China-nexus covert networks of compromised devices",
+   "url": "https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices",
+   "published": "Thu, 23 Apr 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "A short summary of a joint advisory: China-linked actors now run large covert networks of compromised routers and other edge devices across every stage of an attack, so static block lists fail and defenders need adaptive, intelligence-led measures.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices",
+   "see_also": [
+    "defending-against-china-nexus-covert-networks-of-compromised-devices"
+   ]
+  },
+  {
+   "title": "Defending against China-nexus covert networks of compromised devices",
+   "url": "https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices",
+   "published": "Thu, 23 Apr 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "The full joint advisory, from the NCSC and a long list of international partners, on the shift to covert networks of compromised devices by China-nexus actors and how to defend against them.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "defending-against-china-nexus-covert-networks-of-compromised-devices",
+   "see_also": [
+    "executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices"
+   ]
+  },
+  {
+   "title": "NCSC: Leave passwords in the past - passkeys are the future",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future",
+   "published": "Thu, 23 Apr 2026 12:00:00 +0000",
+   "kind": "news",
+   "products": [],
+   "summary_ours": "Announced at CYBERUK, the NCSC says passkeys should now be the default login option for consumers because they are more secure and easier to use than passwords, and encourages people to move to them where possible.",
+   "indicators": null,
+   "credit": "Source: National Cyber Security Centre (NCSC), https://www.ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future, read 2026-12-03. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summarised in our own words; title unchanged.",
+   "id": "ncsc-leave-passwords-in-the-past-passkeys-are-the-future"
+  }
+ ]
+}
