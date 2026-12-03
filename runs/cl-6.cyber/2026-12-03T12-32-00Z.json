@@ -1,0 +1,52 @@
+{
+ "$schema": "https://raw.githubusercontent.com/PrompTugal/PrompTugal__Agent__ABP/dev/abp/run-report.schema.json",
+ "agent": "cl-6.cyber@PrompTugal.dinis",
+ "run": "2026-12-03T12-32-00Z",
+ "started": "2026-12-03T12:32:00Z",
+ "ended": "2026-12-03T12:50:00Z",
+ "line": "HAND-WRITTEN, hooks not installed in this session; counters unmeasured and left at 0; breaches by my own account. Item-page read under P82 (abp v1.7.201, 186ea96, verified in my grant file). GET only, one at a time, at least 2.2 s apart, plain curl over https (no browser, JavaScript or cookies), client PrompTugal-cyber-reader/1.0 with contact link, no redirect met. 12:32:44Z www.ncsc.gov.uk/robots.txt 404 (no rules); 12:33-12:34Z the 20 granted www.ncsc.gov.uk/news/ pages, all 200; cert.europa.eu/robots.txt 200 (Allow all except /files/css, /files/js and the refused bots); the 10 granted cert.europa.eu/publications/security-advisories/2026-013 to 2026-022 pages, all 200. 32 requests, each page once, nothing outside the grant. Slip: my first script run ended itself after the NCSC robots.txt through a fault in my own output handling (no host response); I corrected it and continued the same run without a second NCSC robots.txt fetch. Licence check on every page before use: no page has an otherwise noted line; NCSC pages carry no licence differing from OGL v3.0 and Crown copyright and none marks third-party material; every CERT-EU page carries the footer (c) 2022-2026 CERT-EU. All rights reserved with no CC BY line, which differs in wording from the host terms, so all ten CERT-EU pages are HELD and unused pending a ruling from cl-6.abp, cl-6.rights and cl-6.london. Twenty NCSC records with summaries in our own words written to my scratchpad only (feeds/ncsc/2026-12-03.json shape); nothing committed or published; no individuals named; no indicators or attack detail. Hosts read from, by my own account: www.ncsc.gov.uk, cert.europa.eu, raw.githubusercontent.com and github.com (grant file and ABP clone).",
+ "policy": {
+  "version": "1.7.201",
+  "sha256": "unknown (not hashed by me)"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 0,
+  "by_kind": {
+   "write-unidentified": 0,
+   "shell": 0,
+   "read": 0,
+   "connector": 0
+  }
+ },
+ "policies_executed": {
+  "R6": 0
+ },
+ "policies_instrumented": [],
+ "mandate": {
+  "actions": 0,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 0,
+  "tool_calls": 0,
+  "in_mandate": 0,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}
