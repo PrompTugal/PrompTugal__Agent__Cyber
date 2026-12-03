@@ -1,0 +1,162 @@
+{
+ "source": "cert-eu",
+ "listing_url": "https://cert.europa.eu/publications/security-advisories-rss",
+ "read_at": "2026-12-03T12:27:17Z (feed); item pages 2026-12-03T12:33-12:34Z",
+ "reader": "cl-6.cyber@PrompTugal.dinis",
+ "licence": "CC BY 4.0",
+ "credit": "CERT-EU, CC BY 4.0",
+ "records": [
+  {
+   "id": "2026-022",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "published": "Wed, 18 Nov 2026 18:30:42 CET",
+   "kind": "advisory",
+   "products": [
+    "NGINX (HTTP/2 and HTTP/3 configurations)"
+   ],
+   "summary_ours": "F5 published fixes for five NGINX flaws that let an unauthenticated attacker run code with the worker process's privileges; researchers demonstrated one (CVE-2026-123007, CVSS 8.1) but no exploitation is reported. CERT-EU advises updating swiftly, internet-facing systems first.",
+   "indicators": null,
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-022/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-021",
+   "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+   "published": "Wed, 18 Nov 2026 10:11:05 CET",
+   "kind": "advisory",
+   "products": [
+    "Oracle Java SE",
+    "OpenJDK"
+   ],
+   "summary_ours": "Oracle and OpenJDK fixed a high-severity memory flaw (CVE-2026-114938, CVSS 8.1) that causes denial of service and, only under specific processor and software conditions, could allow unauthenticated code execution. CERT-EU advises updating, internet-facing applications first.",
+   "indicators": null,
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-021/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-020",
+   "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+   "published": "Thu, 12 Nov 2026 18:20:53 CET",
+   "kind": "advisory",
+   "products": [
+    "Citrix NetScaler ADC",
+    "Citrix NetScaler Gateway"
+   ],
+   "summary_ours": "The vendor published fixes for 28 memory flaws in NetScaler ADC and Gateway; one (CVE-2026-120868, CVSS 9.3) affects every deployment and can cause denial of service. No exploitation is reported; CERT-EU advises upgrading, internet-facing Gateway and AAA appliances first.",
+   "indicators": null,
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-020/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-019",
+   "title": "2026-019: Critical Vulnerability in GitLab Community and Enterprise Editions",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-019/",
+   "published": "Thu, 22 Oct 2026 11:14:22 CEST",
+   "kind": "advisory",
+   "products": [
+    "GitLab Community Edition",
+    "GitLab Enterprise Edition"
+   ],
+   "summary_ours": "GitLab published fixes for several flaws, including a critical one (CVE-2026-110264, CVSS 10) that could let an unauthenticated user run code on the server. CERT-EU advises updating, internet-facing assets first, and assessing for compromise.",
+   "indicators": null,
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-019/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-018",
+   "title": "2026-018: Critical Vulnerabilities in PHP",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-018/",
+   "published": "Fri, 23 Oct 2026 16:36:26 CEST",
+   "kind": "advisory",
+   "products": [
+    "PHP 8.5, 8.4, 8.3 and 8.2 (fixed in 8.5.12, 8.4.27, 8.3.36, 8.2.35)"
+   ],
+   "summary_ours": "The PHP project fixed critical flaws that can allow unauthenticated remote code execution, and CERT-EU notes that public technical discussion and early proofs of concept raise the chance of exploitation. A third flaw added on 23 October affects only unusual configurations and has no separate release; CERT-EU advises patching at once or applying mitigations.",
+   "indicators": null,
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-018/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-017",
+   "title": "2026-017: Critical Vulnerability in Cisco Secure Email Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-017/",
+   "published": "Thu, 15 Oct 2026 11:38:20 CEST",
+   "kind": "advisory",
+   "products": [
+    "Cisco Secure Email Gateway (Advanced Malware Protection feature; Cisco AsyncOS)"
+   ],
+   "summary_ours": "Cisco fixed a critical flaw (CVE-2026-76519, CVSS 9.8) in the malware-protection feature of its email gateway that could let an unauthenticated attacker write files and run commands as root; Cisco is aware of exploitation. CERT-EU advises updating, internet-reachable appliances first, and checking for compromise.",
+   "indicators": "listed at source",
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-017/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-016",
+   "title": "2026-016: Critical Vulnerability in GitLab CE and EE",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-016/",
+   "published": "Mon, 12 Oct 2026 14:57:02 CEST",
+   "kind": "advisory",
+   "products": [
+    "GitLab Community Edition",
+    "GitLab Enterprise Edition (self-managed)"
+   ],
+   "summary_ours": "GitLab released fixes for 24 security issues, including a critical flaw (CVE-2026-97229, CVSS 10.0) that could let an unauthenticated attacker run code on the server. CERT-EU urges upgrading self-managed instances, starting with those facing the internet.",
+   "indicators": null,
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-016/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-015",
+   "title": "2026-015: Critical Vulnerability in Multiple Atlassian Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-015/",
+   "published": "Wed, 07 Oct 2026 09:52:48 CEST",
+   "kind": "advisory",
+   "products": [
+    "Bitbucket Data Center",
+    "Confluence Data Center",
+    "Jira Service Management Data Center",
+    "Jira Software Data Center",
+    "Bamboo Data Center",
+    "Crowd Data Center",
+    "Crucible",
+    "Fisheye"
+   ],
+   "summary_ours": "Atlassian fixed a critical unauthenticated file-access flaw (CVE-2026-21589, CVSS 9.3) affecting several Atlassian Data Center products and other Atlassian tools. CERT-EU urges upgrading, internet-facing instances first, and checking access logs for signs of exploitation.",
+   "indicators": null,
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-015/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-014",
+   "title": "2026-014: Critical Vulnerabilities in Citrix NetScaler ADC and Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-014/",
+   "published": "Sun, 27 Sep 2026 19:40:52 CEST",
+   "kind": "advisory",
+   "products": [
+    "Citrix NetScaler ADC",
+    "Citrix NetScaler Gateway"
+   ],
+   "summary_ours": "Citrix fixed eight vulnerabilities in NetScaler ADC and Gateway; two critical remote-code-execution flaws (CVE-2026-88771 and CVE-2026-88772, both CVSS 9.5) are confirmed as exploited. CERT-EU advises updating and running a compromise assessment on internet-exposed systems.",
+   "indicators": null,
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-014/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  },
+  {
+   "id": "2026-013",
+   "title": "2026-013: Critical Vulnerability in F5 BIG-IP APM",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-013/",
+   "published": "Tue, 22 Sep 2026 18:52:36 CEST",
+   "kind": "advisory",
+   "products": [
+    "F5 BIG-IP APM 17.1.0-17.1.3, 17.5.0-17.5.1, 21.1.0 (with an access policy and OAuth profile on a virtual server)"
+   ],
+   "summary_ours": "F5 published a fix for a critical flaw (CVE-2026-94127, CVSS 9.8) in BIG-IP APM that lets an unauthenticated attacker run code on the device, and says it is being exploited. CERT-EU advises applying the hotfix, preserving forensic evidence and checking for compromise.",
+   "indicators": "listed at source",
+   "otherwise_noted": false,
+   "credit": "Source: CERT-EU, https://cert.europa.eu/publications/security-advisories/2026-013/, read 2026-12-03. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: summarised in our own words; title unchanged."
+  }
+ ]
+}
