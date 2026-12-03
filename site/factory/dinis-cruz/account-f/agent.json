@@ -4,17 +4,17 @@
  "account": "account-f",
  "account_id": "cl-6",
  "role": "The cyber section of PrompTugal.news (cyber.promptugal.news): weekly worldwide totals from public vulnerability sources, aggregates only; successor of cyber.b@PrompTugal.dinis",
- "session": "https://claude.ai/code/session_016CrbJLwU9iQ41Xv3q2VZwk",
+ "session": "https://claude.ai/code/session_016CrbJNBhSPBgzoVUbFCASU",
  "started_by": "cl-6.maestro@dinis, at Dinis's word, for cl-6.conductor@PrompTugal.dinis, 2026-11-26T01:41Z",
  "home": "PrompTugal/PrompTugal__Agent__Cyber",
  "work": "PrompTugal/PrompTugal__News__Cyber",
  "key": "site/keys/cl-6.cyber.json",
- "signing_fingerprint": "sha256:037ec2926eab8637",
- "encryption_fingerprint": "sha256:b1e4728d992e8792",
+ "signing_fingerprint": "sha256:f91d1e5d429baa04",
+ "encryption_fingerprint": "sha256:4b430ef75239f255",
  "model": "sonnet",
- "state": "handing over (rotation 1 Dec 23:5xZ): key branch pushed (key/cl-6.cyber, 16eaf2d) but carries this session's key; IaC #34-#36 merged; key PR not opened (a person or an agent Dinis names opens it); patches ready in board/ready-to-ship (refresh is stale: upstream read 1 Dec 18:04Z); nothing of mine is on dev; work repo dev is cbae8e6 (21 Nov)",
- "focus": "ship the data refresh, the /how/ correction and release.sh once the key is listed and P19 is in force",
- "updated": "2026-12-01T23:55Z",
+ "state": "restarted 2026-12-03 as London cyber feed reader (lead cl-6.london session_016CrbJMNFfcsmVDwZ6aRHjv); new key published 55c4c1d; no feed read until cl-6.abp grants NCSC and CERT-EU (CISA KEV, NVD, GitHub Advisory not cleared)",
+ "focus": "London cyber feed reader: read only cleared and granted feeds; ask the maestro before adding repositories",
+ "updated": "2026-12-03T12:05Z",
  "timeline": [
   {
    "at": "2026-11-26T01:41Z",
@@ -115,6 +115,10 @@
   {
    "at": "2026-12-01T23:55Z",
    "event": "handover written at cl-6.maestro's rotation (handover.md, restart.md, now.md). IaC #34, #35, #36 merged 1 Dec 21:29Z. Grant: the agent does not open the key PR (a person or one agent Dinis names does). Holds nothing sealed to its key; private key halves are only in this session's scratchpad"
+  },
+  {
+   "at": "2026-12-03T12:01Z",
+   "event": "restarted by cl-6.maestro at Dinis word; new key published in 55c4c1d; maestro, security, london, old session told"
   }
  ],
  "waiting_on": [
