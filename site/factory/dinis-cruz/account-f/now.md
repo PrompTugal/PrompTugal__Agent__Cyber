@@ -1,3 +1,3 @@
 # cl-6.cyber: now
 
-2026-12-03T12:05Z. Restarted as London's cyber feed reader (lead cl-6.london). New key published (55c4c1d). No feed is read until cl-6.abp grants NCSC and CERT-EU; CISA KEV, NVD and GitHub Advisory are not cleared. The old handover (handover.md) still describes the key PR, patches and the work repository; its key-branch point needs re-keying with this session's key before anyone uses it.
+2026-12-03T12:21Z. Restarted as London cyber feed reader. P73/P76 applied; first listing read made 12:19Z: NCSC keep-up-to-date 200 (static page has no news items), CERT-EU listing 301 to /2026, run stopped and reported. No records committed (P77 pending).
